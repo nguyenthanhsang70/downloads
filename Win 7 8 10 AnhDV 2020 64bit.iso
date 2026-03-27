@@ -1,0 +1,461 @@
+
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head><link rel="stylesheet" href="/DXR.axd?r=0_2218,0_2313,1_66,1_67,0_2222,0_2318,0_56,1_208,0_2206,1_207,0_2211-71gQv" /><title>
+	正兴 - 文件浏览器
+</title><meta name="viewport" content="width=device-width, initial-scale=1" /><link rel="shortcut icon" type="image/png" href="images/favicon.jpg" />
+    <script src="Scripts/jquery-3.0.0.min.js"></script>
+    <script src="Scripts/bootstrap.min.js"></script>
+    <link href="Content/bootstrap.min.css" rel="stylesheet" />
+</head>
+<body>
+    <form method="post" action="./Default.aspx?dir=files%2fSupport+OS%2fOS%2fWIN+7+USB+3.0" id="form1">
+<div class="aspNetHidden">
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="" />
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="" />
+<input type="hidden" name="__LASTFOCUS" id="__LASTFOCUS" value="" />
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="/wEPDwUKMTEyMDYyODY1Nw9kFgJmD2QWAgIDD2QWBAIBDxBkZBYBZmQCAw9kFgQCAQ9kFgICAw8WAh4JaW5uZXJodG1sBY8CPGEgaHJlZj0nL0RlZmF1bHQuYXNweD9kaXI9ZmlsZXMnPmZpbGVzPC9hPiAvIDxhIGhyZWY9Jy9EZWZhdWx0LmFzcHg/ZGlyPWZpbGVzJTJGU3VwcG9ydCUyME9TJz5TdXBwb3J0IE9TPC9hPiAvIDxhIGhyZWY9Jy9EZWZhdWx0LmFzcHg/ZGlyPWZpbGVzJTJGU3VwcG9ydCUyME9TJTJGT1MnPk9TPC9hPiAvIDxhIGhyZWY9Jy9EZWZhdWx0LmFzcHg/ZGlyPWZpbGVzJTJGU3VwcG9ydCUyME9TJTJGT1MlMkZXSU4lMjA3JTIwVVNCJTIwMy4wJz5XSU4gNyBVU0IgMy4wPC9hPiAvIGQCAw88KwAmAwAPFgIeD0RhdGFTb3VyY2VCb3VuZGdkBg9kEBYJZgIBAgICAwIEAgUCBgIHAggWCTwrAAgBABYCHgtHbG9iYWxJbmRleGY8KwAMAQAWAh8CAgE8KwAMAQAWAh8CAgI8KwAMAQAWAh8CAgM8KwAMAQAWAh8CAgQ8KwAMAQAWAh8CAgU8KwAMAQAWAh8CAgY8KwAMAQAWAh8CAgc8KwAMAQAWAh8CAggPFgkCAQICAgICAwICAgICBAIFAgUWBQV+RGV2RXhwcmVzcy5XZWIuR3JpZFZpZXdDb21tYW5kQ29sdW1uLCBEZXZFeHByZXNzLldlYi52MjIuMiwgVmVyc2lvbj0yMi4yLjMuMCwgQ3VsdHVyZT1uZXV0cmFsLCBQdWJsaWNLZXlUb2tlbj1iODhkMTc1NGQ3MDBlNDlhBX9EZXZFeHByZXNzLldlYi5HcmlkVmlld0RhdGFUZXh0Q29sdW1uLCBEZXZFeHByZXNzLldlYi52MjIuMiwgVmVyc2lvbj0yMi4yLjMuMCwgQ3VsdHVyZT1uZXV0cmFsLCBQdWJsaWNLZXlUb2tlbj1iODhkMTc1NGQ3MDBlNDlhBYABRGV2RXhwcmVzcy5XZWIuR3JpZFZpZXdEYXRhSW1hZ2VDb2x1bW4sIERldkV4cHJlc3MuV2ViLnYyMi4yLCBWZXJzaW9uPTIyLjIuMy4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWI4OGQxNzU0ZDcwMGU0OWEFhAFEZXZFeHByZXNzLldlYi5HcmlkVmlld0RhdGFIeXBlckxpbmtDb2x1bW4sIERldkV4cHJlc3MuV2ViLnYyMi4yLCBWZXJzaW9uPTIyLjIuMy4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWI4OGQxNzU0ZDcwMGU0OWEFf0RldkV4cHJlc3MuV2ViLkdyaWRWaWV3RGF0YURhdGVDb2x1bW4sIERldkV4cHJlc3MuV2ViLnYyMi4yLCBWZXJzaW9uPTIyLjIuMy4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWI4OGQxNzU0ZDcwMGU0OWEYPCsABwEFFCsAAmRkFgICAQ9kFgJmD2QWAmYPZBYCZg9kFgIFC0RYTWFpblRhYmxlD2QWCAUKRFhEYXRhUm93MA9kFgQFCXRjY2VsbDBfMg9kFgJmD2QWAmYPZBYCZg9kFgJmDxUCQWZpbGVzL1N1cHBvcnQgT1MvT1MvV0lOIDcgVVNCIDMuMC9XaW4gNyA4IDEwIEFuaERWIDIwMjAgMzJiaXQuaXNvG1dpbiA3IDggMTAgQW5oRFYgMjAyMCAzMmJpdGQFCXRjY2VsbDBfNg9kFgJmD2QWAmYPZBYCZg9kFgQCAQ8PFgIeD0NvbW1hbmRBcmd1bWVudAVBZmlsZXMvU3VwcG9ydCBPUy9PUy9XSU4gNyBVU0IgMy4wL1dpbiA3IDggMTAgQW5oRFYgMjAyMCAzMmJpdC5pc29kZAIDDw8WAh8DBUFmaWxlcy9TdXBwb3J0IE9TL09TL1dJTiA3IFVTQiAzLjAvV2luIDcgOCAxMCBBbmhEViAyMDIwIDMyYml0Lmlzb2RkBQpEWERhdGFSb3cxD2QWBAUJdGNjZWxsMV8yD2QWAmYPZBYCZg9kFgJmD2QWAmYPFQJBZmlsZXMvU3VwcG9ydCBPUy9PUy9XSU4gNyBVU0IgMy4wL1dpbiA3IDggMTAgQW5oRFYgMjAyMCA2NGJpdC5pc28bV2luIDcgOCAxMCBBbmhEViAyMDIwIDY0Yml0ZAUJdGNjZWxsMV82D2QWAmYPZBYCZg9kFgJmD2QWBAIBDw8WAh8DBUFmaWxlcy9TdXBwb3J0IE9TL09TL1dJTiA3IFVTQiAzLjAvV2luIDcgOCAxMCBBbmhEViAyMDIwIDY0Yml0Lmlzb2RkAgMPDxYCHwMFQWZpbGVzL1N1cHBvcnQgT1MvT1MvV0lOIDcgVVNCIDMuMC9XaW4gNyA4IDEwIEFuaERWIDIwMjAgNjRiaXQuaXNvZGQFCkRYRGF0YVJvdzIPZBYEBQl0Y2NlbGwyXzIPZBYCZg9kFgJmD2QWAmYPZBYCZg8VAkxmaWxlcy9TdXBwb3J0IE9TL09TL1dJTiA3IFVTQiAzLjAvV2luZG93czdfeDMyX1VTQjMuMF84LTIwMThbYW5oLWR2LmNvbV0uaXNvJldpbmRvd3M3X3gzMl9VU0IzLjBfOC0yMDE4W2FuaC1kdi5jb21dZAUJdGNjZWxsMl82D2QWAmYPZBYCZg9kFgJmD2QWBAIBDw8WAh8DBUxmaWxlcy9TdXBwb3J0IE9TL09TL1dJTiA3IFVTQiAzLjAvV2luZG93czdfeDMyX1VTQjMuMF84LTIwMThbYW5oLWR2LmNvbV0uaXNvZGQCAw8PFgIfAwVMZmlsZXMvU3VwcG9ydCBPUy9PUy9XSU4gNyBVU0IgMy4wL1dpbmRvd3M3X3gzMl9VU0IzLjBfOC0yMDE4W2FuaC1kdi5jb21dLmlzb2RkBQpEWERhdGFSb3czD2QWBAUJdGNjZWxsM18yD2QWAmYPZBYCZg9kFgJmD2QWAmYPFQJMZmlsZXMvU3VwcG9ydCBPUy9PUy9XSU4gNyBVU0IgMy4wL1dpbmRvd3M3X3g2NF9VU0IzLjBfOC0yMDE4W2FuaC1kdi5jb21dLmlzbyZXaW5kb3dzN194NjRfVVNCMy4wXzgtMjAxOFthbmgtZHYuY29tXWQFCXRjY2VsbDNfNg9kFgJmD2QWAmYPZBYCZg9kFgQCAQ8PFgIfAwVMZmlsZXMvU3VwcG9ydCBPUy9PUy9XSU4gNyBVU0IgMy4wL1dpbmRvd3M3X3g2NF9VU0IzLjBfOC0yMDE4W2FuaC1kdi5jb21dLmlzb2RkAgMPDxYCHwMFTGZpbGVzL1N1cHBvcnQgT1MvT1MvV0lOIDcgVVNCIDMuMC9XaW5kb3dzN194NjRfVVNCMy4wXzgtMjAxOFthbmgtZHYuY29tXS5pc29kZBgBBR5fX0NvbnRyb2xzUmVxdWlyZVBvc3RCYWNrS2V5X18WBgUiY3RsMDAkQ29udGVudFBsYWNlSG9sZGVyMSRncmlkTWFpbgU2Y3RsMDAkQ29udGVudFBsYWNlSG9sZGVyMSRncmlkTWFpbiRjdGwwMCREWEVkaXRvcjckREREBTZjdGwwMCRDb250ZW50UGxhY2VIb2xkZXIxJGdyaWRNYWluJGN0bDAwJERYRWRpdG9yOCREREQFLGN0bDAwJENvbnRlbnRQbGFjZUhvbGRlcjEkZ3JpZE1haW4kRFhDVE1lbnUwBTVjdGwwMCRDb250ZW50UGxhY2VIb2xkZXIxJGdyaWRNYWluJERYRlJFZGl0b3Jjb2w3JERERAU1Y3RsMDAkQ29udGVudFBsYWNlSG9sZGVyMSRncmlkTWFpbiREWEZSRWRpdG9yY29sOCRERESNT0lDy+pWM+TXT9E3JGIECLxAdOMIyxz3SbN8ohW+ZQ==" />
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['form1'];
+if (!theForm) {
+    theForm = document.form1;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+
+
+<script src="/WebResource.axd?d=AMixz7G9wWXcqxFqeUf89C8AlsRKFqQiIjZxxtKjdU6QV6FR2vhXs0lrngoaTixfSIrMgd0adu8OH_j5u2C3tk5D8UrbZBtA7y1XgM_Ofmc1&amp;t=638883523099574018" type="text/javascript"></script>
+
+<div class="aspNetHidden">
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="CA0B0334" />
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="/wEdABDDrKkrMQZi+lJCoHKpIjuj2ESLGtrYuC7vnz3IyHQOdSfVbOK+VGzI2QuywIAdIh2M4kYom041ASa2/P0UQXFofankDE8I3x9g/pMtdKgtbIZ1Hv/GYK1/S6fgQ28hS0JvRFJ2ruMk22O/cJasGCQ875mnUptocG6qGPX2KN2oZ09rkuEWVqq4ejD43HROKzgOUoxZ8t7U605YPTq67bKKooBU1kwiAXvZO3WSYyX0LVUNudIu5tvfSKCCxjJwficFo8CrXdQpK1qAFYAcQBiVywdWaZZxdSf0LJklzk0TSVf5OjVpnzIqtCI7aARCO/JBUO6NOfE+QV5QdybGf01vl/vGtHprFq3pPYL06QlYkX7kn2C2i+5RYkmXrtEJnGQ=" />
+</div>
+        <div class="container-fluid">
+            <br />
+
+            <div class="row" id="logo" style="text-align: center">
+                <a class="col-12" href="/" title="ZhengXing">
+                    <img src="images/favicon.jpg" />
+                </a>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-12 col-md-10 d-flex justify-content-end">
+                    <select name="ctl00$cbbLanguage" onchange="javascript:setTimeout(&#39;__doPostBack(\&#39;ctl00$cbbLanguage\&#39;,\&#39;\&#39;)&#39;, 0)" id="cbbLanguage" class="btn btn-light" style="width:160px;">
+	<option selected="selected" value="vi-VN">Tiếng Việt</option>
+	<option value="en-US">English</option>
+	<option value="zh-cn">中文</option>
+
+</select>
+                </div>
+            </div>
+
+            
+    <br />
+    <div id="ContentPlaceHolder1_content" class="row">
+        <div class="d-flex justify-content-center w-100">
+            <div style="width: 80%; max-width: 1200px;">
+                <div class="row">
+                    <div class="col-2">
+                        Thư mục hiện tại
+                    </div>
+                    <div id="ContentPlaceHolder1_currentfolderdiv" class="col"><a href='/Default.aspx?dir=files'>files</a> / <a href='/Default.aspx?dir=files%2FSupport%20OS'>Support OS</a> / <a href='/Default.aspx?dir=files%2FSupport%20OS%2FOS'>OS</a> / <a href='/Default.aspx?dir=files%2FSupport%20OS%2FOS%2FWIN%207%20USB%203.0'>WIN 7 USB 3.0</a> / </div>
+                </div>
+            </div>
+        </div>
+        <br />
+    </div>
+    <br />
+    <div class="row">
+        <div class="d-flex justify-content-center w-100">
+            <div style="width: 80%; max-width: 1200px;">
+                <script id="dxis_1549442653" src="/DXR.axd?r=1_9,1_10,1_253,1_21,1_62,1_11,1_12,1_13,1_17,1_211,1_224,1_225,1_226,1_209,1_228,1_237,1_239,1_240,1_231,1_235,1_241,1_181,1_182,1_187,1_19,1_20,1_188,1_190,1_15,1_39,1_192,1_22,1_31,1_252-71gQv"></script><table class="dxgvControl_Metropolis dxgv" id="ContentPlaceHolder1_gridMain" style="width:100%;border-collapse:separate;">
+	<tr>
+		<td><div class="dxmLite_Metropolis dxm-ltr">
+			<div class="dxm-main dxm-horizontal dxm-noWrap dxctToolbar_Metropolis dxct-sys dxgvCTTop dxmtb" id="ContentPlaceHolder1_gridMain_DXCTMenu0" style="width:100%;text-align:Left;">
+				<ul class="dx dxm-image-l">
+					<li class="dxm-item dxct-if"><div class="dxm-content dxm-hasText">
+						<img class="dxIcon_iconbuilder_actions_arrow2down_svg_32x32 dxm-image dx-vam" src="/DXR.axd?r=1_87-71gQv" alt="" /><span class="dx-vam dxm-contentText">Tải về thư mục hiện tại</span>
+					</div></li><li class="dxm-spacing"></li><li class="dxm-item dxct-il"><div class="dxm-content dxm-hasText">
+						<img class="dxIcon_dashboards_itemtypechecked_svg_32x32 dxm-image dx-vam" src="/DXR.axd?r=1_87-71gQv" alt="" /><span class="dx-vam dxm-contentText">Tải về c&#225;c mục đ&#227; chọn</span>
+					</div></li>
+				</ul>
+			</div><b class="dx-clear"></b>
+		</div><script id="dxss_193354559">
+<!--
+ASPx.AddHoverItems('ContentPlaceHolder1_gridMain_DXCTMenu0',[[['dxm-hovered',''],['',''],['DXI0_','DXI1_'],['','T']]]);
+ASPx.AddDisabledItems('ContentPlaceHolder1_gridMain_DXCTMenu0',[[['dxm-disabled'],[''],['DXI0_','DXI1_'],['','T'],[[{'spriteCssClass':'dxIcon_iconbuilder_actions_arrow2down_svg_32x32_disabled'}],[{'spriteCssClass':'dxIcon_dashboards_itemtypechecked_svg_32x32_disabled'}]],['Img','PImg']]]);
+ASPx.createControl(ASPxClientGridToolbar,'ContentPlaceHolder1_gridMain_DXCTMenu0','',{'uniqueID':'ctl00$ContentPlaceHolder1$gridMain$DXCTMenu0','cpItemsProps':{'commands':{'0':'Custom','1':'Custom','2':'Custom'},'ibpv':[]},'renderData':{'':[[0],[1]]}},{'ItemClick':function(s,e){ASPx.GCmdToolbarMenuItemClick('ContentPlaceHolder1_gridMain',s,e)}},null,{'items':[{'name':'DownloadCurrentFolder'},{'name':'DownloadSelectedItem'},{'name':'UploadFile','visible':false}]});
+
+//-->
+</script><div id="ContentPlaceHolder1_gridMain_DXSearchPanel" class="dxgvSearchPanel_Metropolis">
+			<table>
+				<tr>
+					<td style="width:100%;"><table class="dxeButtonEditSys dxeButtonEdit_Metropolis" id="ContentPlaceHolder1_gridMain_DXSE" style="width:100%;">
+						<tr>
+							<td class="dxic" style="width:100%;"><input class="dxeEditArea_Metropolis dxeEditAreaSys" id="ContentPlaceHolder1_gridMain_DXSE_I" name="ctl00$ContentPlaceHolder1$gridMain$DXSE" onchange="ASPx.EValueChanged(&#39;ContentPlaceHolder1_gridMain_DXSE&#39;)" value="Enter text to search..." type="text" /></td><td id="ContentPlaceHolder1_gridMain_DXSE_B-100" class="dxHideContent dxeButton dxeButtonEditButton_Metropolis dxeButtonEditClearButton_Metropolis" onmousedown="ASPx.BEClear(&#39;ContentPlaceHolder1_gridMain_DXSE&#39;, event)"><img id="ContentPlaceHolder1_gridMain_DXSE_B-100Img" class="dxEditors_edtClear_Metropolis" src="/DXR.axd?r=1_87-71gQv" alt="x" /></td>
+						</tr>
+					</table><script id="dxss_785317235">
+<!--
+ASPx.AddHoverItems('ContentPlaceHolder1_gridMain_DXSE',[[['dxeButtonEditButtonHover_Metropolis'],[''],['B-100']]]);
+ASPx.AddPressedItems('ContentPlaceHolder1_gridMain_DXSE',[[['dxeButtonEditButtonPressed_Metropolis'],[''],['B-100']]]);
+ASPx.AddDisabledItems('ContentPlaceHolder1_gridMain_DXSE',[[['dxeDisabled_Metropolis'],[''],['','I']],[['dxeDisabled_Metropolis dxeButtonDisabled_Metropolis'],[''],['B-100'],,[[{'spriteCssClass':'dxEditors_edtClearDisabled_Metropolis'}]],['Img']]]);
+ASPx.createControl(ASPxClientButtonEdit,'ContentPlaceHolder1_gridMain_DXSE','',{'uniqueID':'ctl00$ContentPlaceHolder1$gridMain$DXSE','scStates':2,'scPostfix':'Metropolis','stateObject':{'rawValue':''},'nullText':'Enter text to search...','forceShowClearButtonAlways':true},null,null,{'decorationStyles':[{'key':'F','className':'dxeFocused_Metropolis','cssText':''},{'key':'N','className':'dxeNullText_Metropolis','cssText':''}]});
+
+//-->
+</script></td>
+				</tr>
+			</table>
+		</div><div id="ContentPlaceHolder1_gridMain_grouppanel" class="dxgvGroupPanel_Metropolis" oncontextmenu="return ASPx.GVContextMenu(&#39;ContentPlaceHolder1_gridMain&#39;,event);">
+			Drag a column header here to group by that column
+		</div><table id="ContentPlaceHolder1_gridMain_DXMainTable" class="dxgvTable_Metropolis" oncontextmenu="return ASPx.GVContextMenu(&#39;ContentPlaceHolder1_gridMain&#39;,event);" style="width:100%;empty-cells:show;">
+			<tr id="ContentPlaceHolder1_gridMain_DXHeadersRow0">
+				<td id="ContentPlaceHolder1_gridMain_col0" class="dxgvHeader_Metropolis" style="border-top-width:0px;border-left-width:0px;"><table style="width:100%;">
+					<tr>
+						<td class="dx-ac"><span class="dxWeb_edtCheckBoxUnchecked_Metropolis dxICheckBox_Metropolis dxichSys dx-not-acc" title="Selection state of all rows on this page"><input id="ContentPlaceHolder1_gridMain_DXSelAllBtn0" class="dxKBSI" value="U" type="text" readonly="readonly" style="border-width:0;width:0;height:0;padding:0;margin:0;background-color:transparent;display:block;" /></span></td>
+					</tr>
+				</table></td><td id="ContentPlaceHolder1_gridMain_col1" class="dxgvHeader_Metropolis" style="border-top-width:0px;border-left-width:0px;"><table style="width:100%;">
+					<tr>
+						<td>STT</td><td style="width:1px;text-align:right;"><span class="dx-vam">&nbsp;</span></td>
+					</tr>
+				</table></td><td id="ContentPlaceHolder1_gridMain_col3" class="dxgvHeader_Metropolis" style="border-top-width:0px;border-left-width:0px;"><table style="width:100%;">
+					<tr>
+						<td>Icon</td><td style="width:1px;text-align:right;"><span class="dx-vam">&nbsp;</span></td>
+					</tr>
+				</table></td><td id="ContentPlaceHolder1_gridMain_col2" class="dxgvHeader_Metropolis" style="border-top-width:0px;border-left-width:0px;"><table style="width:100%;">
+					<tr>
+						<td>Tên tệp tin</td><td style="width:1px;text-align:right;"><span class="dx-vam">&nbsp;</span></td>
+					</tr>
+				</table></td><td id="ContentPlaceHolder1_gridMain_col4" class="dxgvHeader_Metropolis" style="border-top-width:0px;border-left-width:0px;"><table style="width:100%;">
+					<tr>
+						<td>Phần mở rộng</td><td style="width:1px;text-align:right;"><span class="dx-vam">&nbsp;</span></td>
+					</tr>
+				</table></td><td id="ContentPlaceHolder1_gridMain_col5" class="dxgvHeader_Metropolis" style="border-top-width:0px;border-left-width:0px;"><table style="width:100%;">
+					<tr>
+						<td>Dung lượng</td><td style="width:1px;text-align:right;"><span class="dx-vam">&nbsp;</span></td>
+					</tr>
+				</table></td><td id="ContentPlaceHolder1_gridMain_col7" class="dxgvHeader_Metropolis" style="border-top-width:0px;border-left-width:0px;"><table style="width:100%;">
+					<tr>
+						<td>Ngày tạo</td><td style="width:1px;text-align:right;"><span class="dx-vam">&nbsp;</span></td>
+					</tr>
+				</table></td><td id="ContentPlaceHolder1_gridMain_col8" class="dxgvHeader_Metropolis" style="border-top-width:0px;border-left-width:0px;"><table style="width:100%;">
+					<tr>
+						<td>Ngày cập nhật</td><td style="width:1px;text-align:right;"><span class="dx-vam">&nbsp;</span></td>
+					</tr>
+				</table></td><td id="ContentPlaceHolder1_gridMain_col6" class="dxgvHeader_Metropolis" style="width:200px;border-top-width:0px;border-left-width:0px;border-right-width:0px;"><table style="width:100%;">
+					<tr>
+						<td>Hành động</td><td style="width:1px;text-align:right;"><span class="dx-vam">&nbsp;</span></td>
+					</tr>
+				</table></td>
+			</tr><tr id="ContentPlaceHolder1_gridMain_DXFilterRow" class="dxgvFilterRow_Metropolis">
+				<td class="dxgvCommandColumn_Metropolis dxgv dx-ac">&nbsp;</td><td class="dxgv"><table class="dxeTextBoxSys dxeTextBox_Metropolis dxeTextBoxDefaultWidthSys" id="ContentPlaceHolder1_gridMain_DXFREditorcol1" style="width:100%;">
+					<tr>
+						<td class="dxic" style="width:100%;"><input class="dxeEditArea_Metropolis dxeEditAreaSys" id="ContentPlaceHolder1_gridMain_DXFREditorcol1_I" name="ctl00$ContentPlaceHolder1$gridMain$DXFREditorcol1" onchange="ASPx.EValueChanged(&#39;ContentPlaceHolder1_gridMain_DXFREditorcol1&#39;)" type="text" /></td>
+					</tr>
+				</table><script id="dxss_1419957145">
+<!--
+ASPx.createControl(ASPxClientTextBox,'ContentPlaceHolder1_gridMain_DXFREditorcol1','',{'uniqueID':'ctl00$ContentPlaceHolder1$gridMain$DXFREditorcol1','scStates':6,'scPostfix':'Metropolis'},{'ValueChanged':function(s, event) { ASPx.GVFilterChanged('ContentPlaceHolder1_gridMain',s); },'KeyDown':function(s, event) { ASPx.GVFilterKeyPress('ContentPlaceHolder1_gridMain',s,event); },'UserInput':function(s, event) { ASPx.GVFilterUserInput('ContentPlaceHolder1_gridMain',s); }},null,{'decorationStyles':[{'key':'F','className':'dxeFocused_Metropolis','cssText':''}]});
+
+//-->
+</script></td><td class="dxgv" style="text-align:Center;">&nbsp;</td><td class="dxgv"><table class="dxeTextBoxSys dxeTextBox_Metropolis dxeTextBoxDefaultWidthSys" id="ContentPlaceHolder1_gridMain_DXFREditorcol2" style="width:100%;">
+					<tr>
+						<td class="dxic" style="width:100%;"><input class="dxeEditArea_Metropolis dxeEditAreaSys" id="ContentPlaceHolder1_gridMain_DXFREditorcol2_I" name="ctl00$ContentPlaceHolder1$gridMain$DXFREditorcol2" onchange="ASPx.EValueChanged(&#39;ContentPlaceHolder1_gridMain_DXFREditorcol2&#39;)" type="text" /></td>
+					</tr>
+				</table><script id="dxss_1524472841">
+<!--
+ASPx.createControl(ASPxClientTextBox,'ContentPlaceHolder1_gridMain_DXFREditorcol2','',{'uniqueID':'ctl00$ContentPlaceHolder1$gridMain$DXFREditorcol2','scStates':6,'scPostfix':'Metropolis'},{'ValueChanged':function(s, event) { ASPx.GVFilterChanged('ContentPlaceHolder1_gridMain',s); },'KeyDown':function(s, event) { ASPx.GVFilterKeyPress('ContentPlaceHolder1_gridMain',s,event); },'UserInput':function(s, event) { ASPx.GVFilterUserInput('ContentPlaceHolder1_gridMain',s); }},null,{'decorationStyles':[{'key':'F','className':'dxeFocused_Metropolis','cssText':''}]});
+
+//-->
+</script></td><td class="dxgv"><table class="dxeTextBoxSys dxeTextBox_Metropolis dxeTextBoxDefaultWidthSys" id="ContentPlaceHolder1_gridMain_DXFREditorcol4" style="width:100%;">
+					<tr>
+						<td class="dxic" style="width:100%;"><input class="dxeEditArea_Metropolis dxeEditAreaSys" id="ContentPlaceHolder1_gridMain_DXFREditorcol4_I" name="ctl00$ContentPlaceHolder1$gridMain$DXFREditorcol4" onchange="ASPx.EValueChanged(&#39;ContentPlaceHolder1_gridMain_DXFREditorcol4&#39;)" type="text" /></td>
+					</tr>
+				</table><script id="dxss_1384427179">
+<!--
+ASPx.createControl(ASPxClientTextBox,'ContentPlaceHolder1_gridMain_DXFREditorcol4','',{'uniqueID':'ctl00$ContentPlaceHolder1$gridMain$DXFREditorcol4','scStates':6,'scPostfix':'Metropolis'},{'ValueChanged':function(s, event) { ASPx.GVFilterChanged('ContentPlaceHolder1_gridMain',s); },'KeyDown':function(s, event) { ASPx.GVFilterKeyPress('ContentPlaceHolder1_gridMain',s,event); },'UserInput':function(s, event) { ASPx.GVFilterUserInput('ContentPlaceHolder1_gridMain',s); }},null,{'decorationStyles':[{'key':'F','className':'dxeFocused_Metropolis','cssText':''}]});
+
+//-->
+</script></td><td class="dxgv"><table class="dxeTextBoxSys dxeTextBox_Metropolis dxeTextBoxDefaultWidthSys" id="ContentPlaceHolder1_gridMain_DXFREditorcol5" style="width:100%;">
+					<tr>
+						<td class="dxic" style="width:100%;"><input class="dxeEditArea_Metropolis dxeEditAreaSys" id="ContentPlaceHolder1_gridMain_DXFREditorcol5_I" name="ctl00$ContentPlaceHolder1$gridMain$DXFREditorcol5" onchange="ASPx.EValueChanged(&#39;ContentPlaceHolder1_gridMain_DXFREditorcol5&#39;)" type="text" /></td>
+					</tr>
+				</table><script id="dxss_644640975">
+<!--
+ASPx.createControl(ASPxClientTextBox,'ContentPlaceHolder1_gridMain_DXFREditorcol5','',{'uniqueID':'ctl00$ContentPlaceHolder1$gridMain$DXFREditorcol5','scStates':6,'scPostfix':'Metropolis'},{'ValueChanged':function(s, event) { ASPx.GVFilterChanged('ContentPlaceHolder1_gridMain',s); },'KeyDown':function(s, event) { ASPx.GVFilterKeyPress('ContentPlaceHolder1_gridMain',s,event); },'UserInput':function(s, event) { ASPx.GVFilterUserInput('ContentPlaceHolder1_gridMain',s); }},null,{'decorationStyles':[{'key':'F','className':'dxeFocused_Metropolis','cssText':''}]});
+
+//-->
+</script></td><td class="dxgv"><script id="dxss_794936070">
+<!--
+(function(){
+var a = {'is12HoursCulture':true,'currGroupSeparator':'.','abbrDayNames':['CN','T2','T3','T4','T5','T6','T7'],'monthNames':['Tháng Giêng','Tháng Hai','Tháng Ba','Tháng Tư','Tháng Năm','Tháng Sáu','Tháng Bảy','Tháng Tám','Tháng Chín','Tháng Mười','Tháng Mười Một','Tháng Mười Hai',''],'numGroupSeparator':'.','currDecimalPoint':',','currPosPattern':3,'longDate':'dd MMMM yyyy','abbrMonthNames':['Thg1','Thg2','Thg3','Thg4','Thg5','Thg6','Thg7','Thg8','Thg9','Thg10','Thg11','Thg12',''],'pm':'CH','twoDigitYearMax':2049,'numPosInf':'∞','numNegInf':'-∞','currNegPattern':8,'am':'SA','monthDay':'dd MMMM','currency':'₫','numDecimalPoint':',','percentPattern':1,'dayNames':['Chủ Nhật','Thứ Hai','Thứ Ba','Thứ Tư','Thứ Năm','Thứ Sáu','Thứ Bảy'],'genMonthNames':['Tháng Giêng','Tháng Hai','Tháng Ba','Tháng Tư','Tháng Năm','Tháng Sáu','Tháng Bảy','Tháng Tám','Tháng Chín','Tháng Mười','Tháng Mười Một','Tháng Mười Hai',''],'shortDate':'dd/MM/yyyy'};
+for(var b in a) ASPx.CultureInfo[b] = a[b];
+})();
+
+
+//-->
+</script><table id="ContentPlaceHolder1_gridMain_DXFREditorcol7_LP" class="dxeLoadingPanel_Metropolis dxlpLoadingPanel_Metropolis" style="left:0px;top:0px;z-index:30000;display:none;">
+					<tr>
+						<td class="dx" style="padding-right:0px;"><img class="dxlp-loadingImage dxlp-imgPosLeft" src="/DXR.axd?r=1_87-71gQv" alt="" style="vertical-align:middle;" /></td><td class="dx" style="padding-left:0px;"><span id="ContentPlaceHolder1_gridMain_DXFREditorcol7_TL">Loading&hellip;</span></td>
+					</tr>
+				</table><table class="dxeButtonEditSys dxeButtonEdit_Metropolis" id="ContentPlaceHolder1_gridMain_DXFREditorcol7" style="width:100%;">
+					<tr>
+						<td class="dxic" onmousedown="return ASPx.DDMC_MD(&#39;ContentPlaceHolder1_gridMain_DXFREditorcol7&#39;, event)" style="width:100%;"><input class="dxeEditArea_Metropolis dxeEditAreaSys" autocomplete="off" id="ContentPlaceHolder1_gridMain_DXFREditorcol7_I" name="ctl00$ContentPlaceHolder1$gridMain$DXFREditorcol7" onchange="ASPx.ETextChanged(&#39;ContentPlaceHolder1_gridMain_DXFREditorcol7&#39;)" type="text" /></td><td id="ContentPlaceHolder1_gridMain_DXFREditorcol7_B-100" class="dxHideContent dxeButton dxeButtonEditButton_Metropolis dxeButtonEditClearButton_Metropolis" onmousedown="ASPx.BEClear(&#39;ContentPlaceHolder1_gridMain_DXFREditorcol7&#39;, event)"><img id="ContentPlaceHolder1_gridMain_DXFREditorcol7_B-100Img" class="dxEditors_edtClear_Metropolis" src="/DXR.axd?r=1_87-71gQv" alt="x" /></td><td id="ContentPlaceHolder1_gridMain_DXFREditorcol7_B-1" class="dxeButton dxeButtonEditButton_Metropolis" style="-moz-user-select:none;"><img id="ContentPlaceHolder1_gridMain_DXFREditorcol7_B-1Img" class="dxEditors_edtDropDown_Metropolis" src="/DXR.axd?r=1_87-71gQv" alt="v" /></td>
+					</tr>
+				</table><div id="ContentPlaceHolder1_gridMain_DXFREditorcol7_DDD_PW-1" class="dxpcDropDown_Metropolis dxpclW dxpc-ddSys dxdd-root" style="z-index:10000;display:none;visibility:hidden;">
+					<div class="dxpc-mainDiv dxdd-cal dxpc-shadow">
+						<div class="dxpc-contentWrapper">
+							<div class="dxpc-content">
+								<table style="display:none;">
+									<tr>
+										<td id="ContentPlaceHolder1_gridMain_DXFREditorcol7_DDD_C_EC_D" class="dxeCalendarDay_Metropolis"></td><td id="ContentPlaceHolder1_gridMain_DXFREditorcol7_DDD_C_EC_DS" class="dxeCalendarSelected_Metropolis"></td><td id="ContentPlaceHolder1_gridMain_DXFREditorcol7_DDD_C_EC_DH" class="dxeCalendarHover_Metropolis"></td><td id="ContentPlaceHolder1_gridMain_DXFREditorcol7_DDD_C_EC_DA" class="dxeCalendarOtherMonth_Metropolis"></td><td id="ContentPlaceHolder1_gridMain_DXFREditorcol7_DDD_C_EC_DO" class="dxeCalendarOutOfRange_Metropolis"></td><td id="ContentPlaceHolder1_gridMain_DXFREditorcol7_DDD_C_EC_DDD" class="dxeCalendarDayDisabled_Metropolis"></td><td id="ContentPlaceHolder1_gridMain_DXFREditorcol7_DDD_C_EC_DW" class="dxeCalendarWeekend_Metropolis"></td><td id="ContentPlaceHolder1_gridMain_DXFREditorcol7_DDD_C_EC_DT" class="dxeCalendarToday_Metropolis"></td><td id="ContentPlaceHolder1_gridMain_DXFREditorcol7_DDD_C_EC_DD" class="dxeDisabled_Metropolis"></td><td id="ContentPlaceHolder1_gridMain_DXFREditorcol7_DDD_C_EC_FNI" class="dxeCalendarFastNavItem_Metropolis"></td><td id="ContentPlaceHolder1_gridMain_DXFREditorcol7_DDD_C_EC_FNIS" class="dxeCalendarFastNavItemSelected_Metropolis"></td><td id="ContentPlaceHolder1_gridMain_DXFREditorcol7_DDD_C_EC_FNIH" class="dxeCalendarFastNavItemHover_Metropolis"></td><td id="ContentPlaceHolder1_gridMain_DXFREditorcol7_DDD_C_EC_FNIA" class="dxeCalendarFastNavItemOtherPeriod_Metropolis"></td>
+									</tr>
+								</table><table class="dxeCVC dxeCalendar_Metropolis" id="ContentPlaceHolder1_gridMain_DXFREditorcol7_DDD_C" style="border-color:Silver;border-width:1px;border-style:Solid;border-width:1px;">
+									<tr>
+										<td style="vertical-align:Top;"><table style="width:100%;border-collapse:collapse;">
+											<tr>
+												<td class="dxeCalendarHeader_Metropolis" style="border-top:0;"><table style="width:100%;border-collapse:collapse;">
+													<tr>
+														<td id="ContentPlaceHolder1_gridMain_DXFREditorcol7_DDD_C_PTPC" class="dxe" style="display:none;"><img id="ContentPlaceHolder1_gridMain_DXFREditorcol7_DDD_C_PTPCImg" class="dxEditors_edtCalendarFNPrevPeriod_Metropolis" src="/DXR.axd?r=1_87-71gQv" alt="Back" /></td><td id="ContentPlaceHolder1_gridMain_DXFREditorcol7_DDD_C_PYC" class="dxe"><img id="ContentPlaceHolder1_gridMain_DXFREditorcol7_DDD_C_PYCImg" class="dxEditors_edtCalendarPrevYear_Metropolis" src="/DXR.axd?r=1_87-71gQv" alt="Previous year" /></td><td class="dxeCHS"></td><td id="ContentPlaceHolder1_gridMain_DXFREditorcol7_DDD_C_PMC" class="dxe"><img id="ContentPlaceHolder1_gridMain_DXFREditorcol7_DDD_C_PMCImg" class="dxEditors_edtCalendarPrevMonth_Metropolis" src="/DXR.axd?r=1_87-71gQv" alt="Previous month" /></td><td id="ContentPlaceHolder1_gridMain_DXFREditorcol7_DDD_C_TC" class="dxe" style="width:100%;cursor:default;"><span id="ContentPlaceHolder1_gridMain_DXFREditorcol7_DDD_C_T" style="cursor:pointer;">Tháng Ba 2026</span></td><td id="ContentPlaceHolder1_gridMain_DXFREditorcol7_DDD_C_NMC" class="dxe"><img id="ContentPlaceHolder1_gridMain_DXFREditorcol7_DDD_C_NMCImg" class="dxEditors_edtCalendarNextMonth_Metropolis" src="/DXR.axd?r=1_87-71gQv" alt="Next month" /></td><td class="dxeCHS"></td><td id="ContentPlaceHolder1_gridMain_DXFREditorcol7_DDD_C_NYC" class="dxe"><img id="ContentPlaceHolder1_gridMain_DXFREditorcol7_DDD_C_NYCImg" class="dxEditors_edtCalendarNextYear_Metropolis" src="/DXR.axd?r=1_87-71gQv" alt="Next year" /></td><td id="ContentPlaceHolder1_gridMain_DXFREditorcol7_DDD_C_NTPC" class="dxe" style="display:none;"><img id="ContentPlaceHolder1_gridMain_DXFREditorcol7_DDD_C_NTPCImg" class="dxEditors_edtCalendarFNNextPeriod_Metropolis" src="/DXR.axd?r=1_87-71gQv" alt="Forward" /></td>
+													</tr>
+												</table></td>
+											</tr><tr>
+												<td id="ContentPlaceHolder1_gridMain_DXFREditorcol7_DDD_C_mc" class="dxMonthGridWithWeekNumbers" style="-moz-user-select:none;"><table id="ContentPlaceHolder1_gridMain_DXFREditorcol7_DDD_C_mt" style="width:100%;border-collapse:separate;">
+													<tr class="dx-ac">
+														<td></td><td class="dxeCalendarDayHeader_Metropolis">T2</td><td class="dxeCalendarDayHeader_Metropolis">T3</td><td class="dxeCalendarDayHeader_Metropolis">T4</td><td class="dxeCalendarDayHeader_Metropolis">T5</td><td class="dxeCalendarDayHeader_Metropolis">T6</td><td class="dxeCalendarDayHeader_Metropolis">T7</td><td class="dxeCalendarDayHeader_Metropolis">CN</td>
+													</tr><tr>
+														<td class="dxeCalendarWeekNumber_Metropolis">09</td><td class="dxeCalendarDay_Metropolis dxeCalendarOtherMonth_Metropolis">23</td><td class="dxeCalendarDay_Metropolis dxeCalendarOtherMonth_Metropolis">24</td><td class="dxeCalendarDay_Metropolis dxeCalendarOtherMonth_Metropolis">25</td><td class="dxeCalendarDay_Metropolis dxeCalendarOtherMonth_Metropolis">26</td><td class="dxeCalendarDay_Metropolis dxeCalendarOtherMonth_Metropolis">27</td><td class="dxeCalendarDay_Metropolis dxeCalendarWeekend_Metropolis dxeCalendarOtherMonth_Metropolis">28</td><td class="dxeCalendarDay_Metropolis dxeCalendarWeekend_Metropolis">1</td>
+													</tr><tr>
+														<td class="dxeCalendarWeekNumber_Metropolis">10</td><td class="dxeCalendarDay_Metropolis">2</td><td class="dxeCalendarDay_Metropolis">3</td><td class="dxeCalendarDay_Metropolis">4</td><td class="dxeCalendarDay_Metropolis">5</td><td class="dxeCalendarDay_Metropolis">6</td><td class="dxeCalendarDay_Metropolis dxeCalendarWeekend_Metropolis">7</td><td class="dxeCalendarDay_Metropolis dxeCalendarWeekend_Metropolis">8</td>
+													</tr><tr>
+														<td class="dxeCalendarWeekNumber_Metropolis">11</td><td class="dxeCalendarDay_Metropolis">9</td><td class="dxeCalendarDay_Metropolis">10</td><td class="dxeCalendarDay_Metropolis">11</td><td class="dxeCalendarDay_Metropolis">12</td><td class="dxeCalendarDay_Metropolis">13</td><td class="dxeCalendarDay_Metropolis dxeCalendarWeekend_Metropolis">14</td><td class="dxeCalendarDay_Metropolis dxeCalendarWeekend_Metropolis">15</td>
+													</tr><tr>
+														<td class="dxeCalendarWeekNumber_Metropolis">12</td><td class="dxeCalendarDay_Metropolis">16</td><td class="dxeCalendarDay_Metropolis">17</td><td class="dxeCalendarDay_Metropolis">18</td><td class="dxeCalendarDay_Metropolis">19</td><td class="dxeCalendarDay_Metropolis">20</td><td class="dxeCalendarDay_Metropolis dxeCalendarWeekend_Metropolis">21</td><td class="dxeCalendarDay_Metropolis dxeCalendarWeekend_Metropolis">22</td>
+													</tr><tr>
+														<td class="dxeCalendarWeekNumber_Metropolis">13</td><td class="dxeCalendarDay_Metropolis">23</td><td class="dxeCalendarDay_Metropolis">24</td><td class="dxeCalendarDay_Metropolis">25</td><td class="dxeCalendarDay_Metropolis">26</td><td class="dxeCalendarDay_Metropolis dxeCalendarToday_Metropolis">27</td><td class="dxeCalendarDay_Metropolis dxeCalendarWeekend_Metropolis">28</td><td class="dxeCalendarDay_Metropolis dxeCalendarWeekend_Metropolis">29</td>
+													</tr><tr>
+														<td class="dxeCalendarWeekNumber_Metropolis">14</td><td class="dxeCalendarDay_Metropolis">30</td><td class="dxeCalendarDay_Metropolis">31</td><td class="dxeCalendarDay_Metropolis dxeCalendarOtherMonth_Metropolis">1</td><td class="dxeCalendarDay_Metropolis dxeCalendarOtherMonth_Metropolis">2</td><td class="dxeCalendarDay_Metropolis dxeCalendarOtherMonth_Metropolis">3</td><td class="dxeCalendarDay_Metropolis dxeCalendarWeekend_Metropolis dxeCalendarOtherMonth_Metropolis">4</td><td class="dxeCalendarDay_Metropolis dxeCalendarWeekend_Metropolis dxeCalendarOtherMonth_Metropolis">5</td>
+													</tr>
+												</table></td>
+											</tr><tr>
+												<td id="ContentPlaceHolder1_gridMain_DXFREditorcol7_DDD_C_yc" class="dxFastNavGrid" style="display:none;"><table id="ContentPlaceHolder1_gridMain_DXFREditorcol7_DDD_C_yt" class="dxeCalendarFastNav_Metropolis" style="height:100%;width:100%;border-collapse:separate;">
+													<tr>
+														<td class="dxeCalendarFastNavItemArea_Metropolis" style="height:100%;width:100%;"><table id="ContentPlaceHolder1_gridMain_DXFREditorcol7_DDD_C_yt_n" style="height:100%;width:100%;border-collapse:separate;">
+															<tr>
+																<td class="dxeCalendarFastNavItem_Metropolis dxeCalendarFastNavItemOtherPeriod_Metropolis">Thg1</td><td class="dxeCalendarFastNavItem_Metropolis dxeCalendarFastNavItemOtherPeriod_Metropolis">Thg2</td><td class="dxeCalendarFastNavItem_Metropolis">Thg3</td><td class="dxeCalendarFastNavItem_Metropolis dxeCalendarFastNavItemOtherPeriod_Metropolis">Thg4</td>
+															</tr><tr>
+																<td class="dxeCalendarFastNavItem_Metropolis dxeCalendarFastNavItemOtherPeriod_Metropolis">Thg5</td><td class="dxeCalendarFastNavItem_Metropolis dxeCalendarFastNavItemOtherPeriod_Metropolis">Thg6</td><td class="dxeCalendarFastNavItem_Metropolis dxeCalendarFastNavItemOtherPeriod_Metropolis">Thg7</td><td class="dxeCalendarFastNavItem_Metropolis dxeCalendarFastNavItemOtherPeriod_Metropolis">Thg8</td>
+															</tr><tr>
+																<td class="dxeCalendarFastNavItem_Metropolis dxeCalendarFastNavItemOtherPeriod_Metropolis">Thg9</td><td class="dxeCalendarFastNavItem_Metropolis dxeCalendarFastNavItemOtherPeriod_Metropolis">Thg10</td><td class="dxeCalendarFastNavItem_Metropolis dxeCalendarFastNavItemOtherPeriod_Metropolis">Thg11</td><td class="dxeCalendarFastNavItem_Metropolis dxeCalendarFastNavItemOtherPeriod_Metropolis">Thg12</td>
+															</tr>
+														</table></td>
+													</tr>
+												</table></td>
+											</tr>
+										</table></td>
+									</tr><tr>
+										<td id="ContentPlaceHolder1_gridMain_DXFREditorcol7_DDD_C_F" class="dxeCalendarFooter_Metropolis"><button id="ContentPlaceHolder1_gridMain_DXFREditorcol7_DDD_C_BT" class="dxeCalendarButton_Metropolis" type="button">Today</button><button id="ContentPlaceHolder1_gridMain_DXFREditorcol7_DDD_C_BC" class="dxeCalendarButton_Metropolis" type="button">Clear</button></td>
+									</tr>
+								</table><script id="dxss_355961648">
+<!--
+ASPx.AddHoverItems('ContentPlaceHolder1_gridMain_DXFREditorcol7_DDD_C',[[['dxeCalendarButtonHover_Metropolis'],[''],['BT','BC','BO','BCN','FNP_BO','FNP_BC']]]);
+ASPx.AddPressedItems('ContentPlaceHolder1_gridMain_DXFREditorcol7_DDD_C',[[['dxeCalendarButtonPressed_Metropolis'],[''],['BT','BC','BO','BCN','FNP_BO','FNP_BC']]]);
+ASPx.AddDisabledItems('ContentPlaceHolder1_gridMain_DXFREditorcol7_DDD_C',[[['dxeDisabled_Metropolis'],[''],['']],[['dxeDisabled_Metropolis dxeButtonDisabled_Metropolis'],[''],['BT','BC','BO','BCN','FNP_BO','FNP_BC']],[[''],[''],['PYC','PMC','NMC','NYC'],,[[{'spriteCssClass':'dxEditors_edtCalendarPrevYearDisabled_Metropolis'}],[{'spriteCssClass':'dxEditors_edtCalendarPrevMonthDisabled_Metropolis'}],[{'spriteCssClass':'dxEditors_edtCalendarNextMonthDisabled_Metropolis'}],[{'spriteCssClass':'dxEditors_edtCalendarNextYearDisabled_Metropolis'}]],['Img']]]);
+ASPx.createControl(ASPxClientCalendar,'ContentPlaceHolder1_gridMain_DXFREditorcol7_DDD_C','',{'uniqueID':'ctl00$ContentPlaceHolder1$gridMain$DXFREditorcol7$DDD$C','scStates':2,'scPostfix':'Metropolis','serverCurrentDate':new Date(2026,2,27,0,0,0,0),'visibleDate':new Date(2026,2,27,0,0,0,0),'firstDayOfWeek':1,'fastNavRollbackTexts':['Back To Days', 'Back To Months', 'Back To Years'],'isDateEditCalendar':true},null,null,{'decorationStyles':[{'key':'F','className':'dxeFocused_Metropolis','cssText':''}]});
+
+//-->
+</script>
+							</div>
+						</div>
+					</div>
+				</div><script id="dxss_2032039884">
+<!--
+ASPx.AddHoverItems('ContentPlaceHolder1_gridMain_DXFREditorcol7_DDD',[[['dxpc-closeBtnHover'],[''],['HCB-1']]]);
+ASPx.createControl(ASPxClientPopupControl,'ContentPlaceHolder1_gridMain_DXFREditorcol7_DDD','',{'uniqueID':'ctl00$ContentPlaceHolder1$gridMain$DXFREditorcol7$DDD','adjustInnerControlsSizeOnShow':false,'popupAnimationType':'slide','closeAction':'CloseButton','popupHorizontalAlign':'LeftSides','popupVerticalAlign':'Below','isPopupPositionCorrectionOn':false},{'Shown':function (s, e) { ASPx.DDBPCShown('ContentPlaceHolder1_gridMain_DXFREditorcol7', e); }});
+
+//-->
+</script><script id="dxss_107746472">
+<!--
+ASPx.AddHoverItems('ContentPlaceHolder1_gridMain_DXFREditorcol7',[[['dxeButtonEditButtonHover_Metropolis'],[''],['B-100','B-1']]]);
+ASPx.AddPressedItems('ContentPlaceHolder1_gridMain_DXFREditorcol7',[[['dxeButtonEditButtonPressed_Metropolis'],[''],['B-100','B-1']]]);
+ASPx.AddDisabledItems('ContentPlaceHolder1_gridMain_DXFREditorcol7',[[['dxeDisabled_Metropolis'],[''],['','I']],[['dxeDisabled_Metropolis dxeButtonDisabled_Metropolis'],[''],['B-100','B-1'],,[[{'spriteCssClass':'dxEditors_edtClearDisabled_Metropolis'}],[{'spriteCssClass':'dxEditors_edtDropDownDisabled_Metropolis'}]],['Img']]]);
+ASPx.createControl(ASPxClientDateEdit,'ContentPlaceHolder1_gridMain_DXFREditorcol7','',{'callBack':function(arg) { WebForm_DoCallback('ctl00$ContentPlaceHolder1$gridMain$DXFREditorcol7',arg,ASPx.Callback,'ContentPlaceHolder1_gridMain_DXFREditorcol7',ASPx.CallbackError,true); },'uniqueID':'ctl00$ContentPlaceHolder1$gridMain$DXFREditorcol7','scStates':2,'scPostfix':'Metropolis','stateObject':{'rawValue':'N','useMinDateInsteadOfNull':false},'autoCompleteAttribute':{'name':'autocomplete','value':'off'},'outOfRangeWarningClassName':'dxeOutOfRWarn_Metropolis dxeOutOfRWarnRight_Metropolis','outOfRangeWarningMessages':['The date must be in the range {0}...{1}', 'The date must be greater than or equal to {0}', 'The date must be less than or equal to {0}'],'forceShowClearButtonAlways':true,'dateFormatter':ASPx.DateFormatter.Create('dd/MM/yyyy')},{'ValueChanged':function(s, event) { ASPx.GVFilterChanged('ContentPlaceHolder1_gridMain',s); },'KeyDown':function(s, event) { ASPx.GVFilterSpecKeyPress('ContentPlaceHolder1_gridMain', s, event); }},null,{'decorationStyles':[{'key':'F','className':'dxeFocused_Metropolis','cssText':''}]});
+
+//-->
+</script></td><td class="dxgv"><table id="ContentPlaceHolder1_gridMain_DXFREditorcol8_LP" class="dxeLoadingPanel_Metropolis dxlpLoadingPanel_Metropolis" style="left:0px;top:0px;z-index:30000;display:none;">
+					<tr>
+						<td class="dx" style="padding-right:0px;"><img class="dxlp-loadingImage dxlp-imgPosLeft" src="/DXR.axd?r=1_87-71gQv" alt="" style="vertical-align:middle;" /></td><td class="dx" style="padding-left:0px;"><span id="ContentPlaceHolder1_gridMain_DXFREditorcol8_TL">Loading&hellip;</span></td>
+					</tr>
+				</table><table class="dxeButtonEditSys dxeButtonEdit_Metropolis" id="ContentPlaceHolder1_gridMain_DXFREditorcol8" style="width:100%;">
+					<tr>
+						<td class="dxic" onmousedown="return ASPx.DDMC_MD(&#39;ContentPlaceHolder1_gridMain_DXFREditorcol8&#39;, event)" style="width:100%;"><input class="dxeEditArea_Metropolis dxeEditAreaSys" autocomplete="off" id="ContentPlaceHolder1_gridMain_DXFREditorcol8_I" name="ctl00$ContentPlaceHolder1$gridMain$DXFREditorcol8" onchange="ASPx.ETextChanged(&#39;ContentPlaceHolder1_gridMain_DXFREditorcol8&#39;)" type="text" /></td><td id="ContentPlaceHolder1_gridMain_DXFREditorcol8_B-100" class="dxHideContent dxeButton dxeButtonEditButton_Metropolis dxeButtonEditClearButton_Metropolis" onmousedown="ASPx.BEClear(&#39;ContentPlaceHolder1_gridMain_DXFREditorcol8&#39;, event)"><img id="ContentPlaceHolder1_gridMain_DXFREditorcol8_B-100Img" class="dxEditors_edtClear_Metropolis" src="/DXR.axd?r=1_87-71gQv" alt="x" /></td><td id="ContentPlaceHolder1_gridMain_DXFREditorcol8_B-1" class="dxeButton dxeButtonEditButton_Metropolis" style="-moz-user-select:none;"><img id="ContentPlaceHolder1_gridMain_DXFREditorcol8_B-1Img" class="dxEditors_edtDropDown_Metropolis" src="/DXR.axd?r=1_87-71gQv" alt="v" /></td>
+					</tr>
+				</table><div id="ContentPlaceHolder1_gridMain_DXFREditorcol8_DDD_PW-1" class="dxpcDropDown_Metropolis dxpclW dxpc-ddSys dxdd-root" style="z-index:10000;display:none;visibility:hidden;">
+					<div class="dxpc-mainDiv dxdd-cal dxpc-shadow">
+						<div class="dxpc-contentWrapper">
+							<div class="dxpc-content">
+								<table style="display:none;">
+									<tr>
+										<td id="ContentPlaceHolder1_gridMain_DXFREditorcol8_DDD_C_EC_D" class="dxeCalendarDay_Metropolis"></td><td id="ContentPlaceHolder1_gridMain_DXFREditorcol8_DDD_C_EC_DS" class="dxeCalendarSelected_Metropolis"></td><td id="ContentPlaceHolder1_gridMain_DXFREditorcol8_DDD_C_EC_DH" class="dxeCalendarHover_Metropolis"></td><td id="ContentPlaceHolder1_gridMain_DXFREditorcol8_DDD_C_EC_DA" class="dxeCalendarOtherMonth_Metropolis"></td><td id="ContentPlaceHolder1_gridMain_DXFREditorcol8_DDD_C_EC_DO" class="dxeCalendarOutOfRange_Metropolis"></td><td id="ContentPlaceHolder1_gridMain_DXFREditorcol8_DDD_C_EC_DDD" class="dxeCalendarDayDisabled_Metropolis"></td><td id="ContentPlaceHolder1_gridMain_DXFREditorcol8_DDD_C_EC_DW" class="dxeCalendarWeekend_Metropolis"></td><td id="ContentPlaceHolder1_gridMain_DXFREditorcol8_DDD_C_EC_DT" class="dxeCalendarToday_Metropolis"></td><td id="ContentPlaceHolder1_gridMain_DXFREditorcol8_DDD_C_EC_DD" class="dxeDisabled_Metropolis"></td><td id="ContentPlaceHolder1_gridMain_DXFREditorcol8_DDD_C_EC_FNI" class="dxeCalendarFastNavItem_Metropolis"></td><td id="ContentPlaceHolder1_gridMain_DXFREditorcol8_DDD_C_EC_FNIS" class="dxeCalendarFastNavItemSelected_Metropolis"></td><td id="ContentPlaceHolder1_gridMain_DXFREditorcol8_DDD_C_EC_FNIH" class="dxeCalendarFastNavItemHover_Metropolis"></td><td id="ContentPlaceHolder1_gridMain_DXFREditorcol8_DDD_C_EC_FNIA" class="dxeCalendarFastNavItemOtherPeriod_Metropolis"></td>
+									</tr>
+								</table><table class="dxeCVC dxeCalendar_Metropolis" id="ContentPlaceHolder1_gridMain_DXFREditorcol8_DDD_C" style="border-color:Silver;border-width:1px;border-style:Solid;border-width:1px;">
+									<tr>
+										<td style="vertical-align:Top;"><table style="width:100%;border-collapse:collapse;">
+											<tr>
+												<td class="dxeCalendarHeader_Metropolis" style="border-top:0;"><table style="width:100%;border-collapse:collapse;">
+													<tr>
+														<td id="ContentPlaceHolder1_gridMain_DXFREditorcol8_DDD_C_PTPC" class="dxe" style="display:none;"><img id="ContentPlaceHolder1_gridMain_DXFREditorcol8_DDD_C_PTPCImg" class="dxEditors_edtCalendarFNPrevPeriod_Metropolis" src="/DXR.axd?r=1_87-71gQv" alt="Back" /></td><td id="ContentPlaceHolder1_gridMain_DXFREditorcol8_DDD_C_PYC" class="dxe"><img id="ContentPlaceHolder1_gridMain_DXFREditorcol8_DDD_C_PYCImg" class="dxEditors_edtCalendarPrevYear_Metropolis" src="/DXR.axd?r=1_87-71gQv" alt="Previous year" /></td><td class="dxeCHS"></td><td id="ContentPlaceHolder1_gridMain_DXFREditorcol8_DDD_C_PMC" class="dxe"><img id="ContentPlaceHolder1_gridMain_DXFREditorcol8_DDD_C_PMCImg" class="dxEditors_edtCalendarPrevMonth_Metropolis" src="/DXR.axd?r=1_87-71gQv" alt="Previous month" /></td><td id="ContentPlaceHolder1_gridMain_DXFREditorcol8_DDD_C_TC" class="dxe" style="width:100%;cursor:default;"><span id="ContentPlaceHolder1_gridMain_DXFREditorcol8_DDD_C_T" style="cursor:pointer;">Tháng Ba 2026</span></td><td id="ContentPlaceHolder1_gridMain_DXFREditorcol8_DDD_C_NMC" class="dxe"><img id="ContentPlaceHolder1_gridMain_DXFREditorcol8_DDD_C_NMCImg" class="dxEditors_edtCalendarNextMonth_Metropolis" src="/DXR.axd?r=1_87-71gQv" alt="Next month" /></td><td class="dxeCHS"></td><td id="ContentPlaceHolder1_gridMain_DXFREditorcol8_DDD_C_NYC" class="dxe"><img id="ContentPlaceHolder1_gridMain_DXFREditorcol8_DDD_C_NYCImg" class="dxEditors_edtCalendarNextYear_Metropolis" src="/DXR.axd?r=1_87-71gQv" alt="Next year" /></td><td id="ContentPlaceHolder1_gridMain_DXFREditorcol8_DDD_C_NTPC" class="dxe" style="display:none;"><img id="ContentPlaceHolder1_gridMain_DXFREditorcol8_DDD_C_NTPCImg" class="dxEditors_edtCalendarFNNextPeriod_Metropolis" src="/DXR.axd?r=1_87-71gQv" alt="Forward" /></td>
+													</tr>
+												</table></td>
+											</tr><tr>
+												<td id="ContentPlaceHolder1_gridMain_DXFREditorcol8_DDD_C_mc" class="dxMonthGridWithWeekNumbers" style="-moz-user-select:none;"><table id="ContentPlaceHolder1_gridMain_DXFREditorcol8_DDD_C_mt" style="width:100%;border-collapse:separate;">
+													<tr class="dx-ac">
+														<td></td><td class="dxeCalendarDayHeader_Metropolis">T2</td><td class="dxeCalendarDayHeader_Metropolis">T3</td><td class="dxeCalendarDayHeader_Metropolis">T4</td><td class="dxeCalendarDayHeader_Metropolis">T5</td><td class="dxeCalendarDayHeader_Metropolis">T6</td><td class="dxeCalendarDayHeader_Metropolis">T7</td><td class="dxeCalendarDayHeader_Metropolis">CN</td>
+													</tr><tr>
+														<td class="dxeCalendarWeekNumber_Metropolis">09</td><td class="dxeCalendarDay_Metropolis dxeCalendarOtherMonth_Metropolis">23</td><td class="dxeCalendarDay_Metropolis dxeCalendarOtherMonth_Metropolis">24</td><td class="dxeCalendarDay_Metropolis dxeCalendarOtherMonth_Metropolis">25</td><td class="dxeCalendarDay_Metropolis dxeCalendarOtherMonth_Metropolis">26</td><td class="dxeCalendarDay_Metropolis dxeCalendarOtherMonth_Metropolis">27</td><td class="dxeCalendarDay_Metropolis dxeCalendarWeekend_Metropolis dxeCalendarOtherMonth_Metropolis">28</td><td class="dxeCalendarDay_Metropolis dxeCalendarWeekend_Metropolis">1</td>
+													</tr><tr>
+														<td class="dxeCalendarWeekNumber_Metropolis">10</td><td class="dxeCalendarDay_Metropolis">2</td><td class="dxeCalendarDay_Metropolis">3</td><td class="dxeCalendarDay_Metropolis">4</td><td class="dxeCalendarDay_Metropolis">5</td><td class="dxeCalendarDay_Metropolis">6</td><td class="dxeCalendarDay_Metropolis dxeCalendarWeekend_Metropolis">7</td><td class="dxeCalendarDay_Metropolis dxeCalendarWeekend_Metropolis">8</td>
+													</tr><tr>
+														<td class="dxeCalendarWeekNumber_Metropolis">11</td><td class="dxeCalendarDay_Metropolis">9</td><td class="dxeCalendarDay_Metropolis">10</td><td class="dxeCalendarDay_Metropolis">11</td><td class="dxeCalendarDay_Metropolis">12</td><td class="dxeCalendarDay_Metropolis">13</td><td class="dxeCalendarDay_Metropolis dxeCalendarWeekend_Metropolis">14</td><td class="dxeCalendarDay_Metropolis dxeCalendarWeekend_Metropolis">15</td>
+													</tr><tr>
+														<td class="dxeCalendarWeekNumber_Metropolis">12</td><td class="dxeCalendarDay_Metropolis">16</td><td class="dxeCalendarDay_Metropolis">17</td><td class="dxeCalendarDay_Metropolis">18</td><td class="dxeCalendarDay_Metropolis">19</td><td class="dxeCalendarDay_Metropolis">20</td><td class="dxeCalendarDay_Metropolis dxeCalendarWeekend_Metropolis">21</td><td class="dxeCalendarDay_Metropolis dxeCalendarWeekend_Metropolis">22</td>
+													</tr><tr>
+														<td class="dxeCalendarWeekNumber_Metropolis">13</td><td class="dxeCalendarDay_Metropolis">23</td><td class="dxeCalendarDay_Metropolis">24</td><td class="dxeCalendarDay_Metropolis">25</td><td class="dxeCalendarDay_Metropolis">26</td><td class="dxeCalendarDay_Metropolis dxeCalendarToday_Metropolis">27</td><td class="dxeCalendarDay_Metropolis dxeCalendarWeekend_Metropolis">28</td><td class="dxeCalendarDay_Metropolis dxeCalendarWeekend_Metropolis">29</td>
+													</tr><tr>
+														<td class="dxeCalendarWeekNumber_Metropolis">14</td><td class="dxeCalendarDay_Metropolis">30</td><td class="dxeCalendarDay_Metropolis">31</td><td class="dxeCalendarDay_Metropolis dxeCalendarOtherMonth_Metropolis">1</td><td class="dxeCalendarDay_Metropolis dxeCalendarOtherMonth_Metropolis">2</td><td class="dxeCalendarDay_Metropolis dxeCalendarOtherMonth_Metropolis">3</td><td class="dxeCalendarDay_Metropolis dxeCalendarWeekend_Metropolis dxeCalendarOtherMonth_Metropolis">4</td><td class="dxeCalendarDay_Metropolis dxeCalendarWeekend_Metropolis dxeCalendarOtherMonth_Metropolis">5</td>
+													</tr>
+												</table></td>
+											</tr><tr>
+												<td id="ContentPlaceHolder1_gridMain_DXFREditorcol8_DDD_C_yc" class="dxFastNavGrid" style="display:none;"><table id="ContentPlaceHolder1_gridMain_DXFREditorcol8_DDD_C_yt" class="dxeCalendarFastNav_Metropolis" style="height:100%;width:100%;border-collapse:separate;">
+													<tr>
+														<td class="dxeCalendarFastNavItemArea_Metropolis" style="height:100%;width:100%;"><table id="ContentPlaceHolder1_gridMain_DXFREditorcol8_DDD_C_yt_n" style="height:100%;width:100%;border-collapse:separate;">
+															<tr>
+																<td class="dxeCalendarFastNavItem_Metropolis dxeCalendarFastNavItemOtherPeriod_Metropolis">Thg1</td><td class="dxeCalendarFastNavItem_Metropolis dxeCalendarFastNavItemOtherPeriod_Metropolis">Thg2</td><td class="dxeCalendarFastNavItem_Metropolis">Thg3</td><td class="dxeCalendarFastNavItem_Metropolis dxeCalendarFastNavItemOtherPeriod_Metropolis">Thg4</td>
+															</tr><tr>
+																<td class="dxeCalendarFastNavItem_Metropolis dxeCalendarFastNavItemOtherPeriod_Metropolis">Thg5</td><td class="dxeCalendarFastNavItem_Metropolis dxeCalendarFastNavItemOtherPeriod_Metropolis">Thg6</td><td class="dxeCalendarFastNavItem_Metropolis dxeCalendarFastNavItemOtherPeriod_Metropolis">Thg7</td><td class="dxeCalendarFastNavItem_Metropolis dxeCalendarFastNavItemOtherPeriod_Metropolis">Thg8</td>
+															</tr><tr>
+																<td class="dxeCalendarFastNavItem_Metropolis dxeCalendarFastNavItemOtherPeriod_Metropolis">Thg9</td><td class="dxeCalendarFastNavItem_Metropolis dxeCalendarFastNavItemOtherPeriod_Metropolis">Thg10</td><td class="dxeCalendarFastNavItem_Metropolis dxeCalendarFastNavItemOtherPeriod_Metropolis">Thg11</td><td class="dxeCalendarFastNavItem_Metropolis dxeCalendarFastNavItemOtherPeriod_Metropolis">Thg12</td>
+															</tr>
+														</table></td>
+													</tr>
+												</table></td>
+											</tr>
+										</table></td>
+									</tr><tr>
+										<td id="ContentPlaceHolder1_gridMain_DXFREditorcol8_DDD_C_F" class="dxeCalendarFooter_Metropolis"><button id="ContentPlaceHolder1_gridMain_DXFREditorcol8_DDD_C_BT" class="dxeCalendarButton_Metropolis" type="button">Today</button><button id="ContentPlaceHolder1_gridMain_DXFREditorcol8_DDD_C_BC" class="dxeCalendarButton_Metropolis" type="button">Clear</button></td>
+									</tr>
+								</table><script id="dxss_1780363033">
+<!--
+ASPx.AddHoverItems('ContentPlaceHolder1_gridMain_DXFREditorcol8_DDD_C',[[['dxeCalendarButtonHover_Metropolis'],[''],['BT','BC','BO','BCN','FNP_BO','FNP_BC']]]);
+ASPx.AddPressedItems('ContentPlaceHolder1_gridMain_DXFREditorcol8_DDD_C',[[['dxeCalendarButtonPressed_Metropolis'],[''],['BT','BC','BO','BCN','FNP_BO','FNP_BC']]]);
+ASPx.AddDisabledItems('ContentPlaceHolder1_gridMain_DXFREditorcol8_DDD_C',[[['dxeDisabled_Metropolis'],[''],['']],[['dxeDisabled_Metropolis dxeButtonDisabled_Metropolis'],[''],['BT','BC','BO','BCN','FNP_BO','FNP_BC']],[[''],[''],['PYC','PMC','NMC','NYC'],,[[{'spriteCssClass':'dxEditors_edtCalendarPrevYearDisabled_Metropolis'}],[{'spriteCssClass':'dxEditors_edtCalendarPrevMonthDisabled_Metropolis'}],[{'spriteCssClass':'dxEditors_edtCalendarNextMonthDisabled_Metropolis'}],[{'spriteCssClass':'dxEditors_edtCalendarNextYearDisabled_Metropolis'}]],['Img']]]);
+ASPx.createControl(ASPxClientCalendar,'ContentPlaceHolder1_gridMain_DXFREditorcol8_DDD_C','',{'uniqueID':'ctl00$ContentPlaceHolder1$gridMain$DXFREditorcol8$DDD$C','scStates':2,'scPostfix':'Metropolis','serverCurrentDate':new Date(2026,2,27,0,0,0,0),'visibleDate':new Date(2026,2,27,0,0,0,0),'firstDayOfWeek':1,'fastNavRollbackTexts':['Back To Days', 'Back To Months', 'Back To Years'],'isDateEditCalendar':true},null,null,{'decorationStyles':[{'key':'F','className':'dxeFocused_Metropolis','cssText':''}]});
+
+//-->
+</script>
+							</div>
+						</div>
+					</div>
+				</div><script id="dxss_3184082">
+<!--
+ASPx.AddHoverItems('ContentPlaceHolder1_gridMain_DXFREditorcol8_DDD',[[['dxpc-closeBtnHover'],[''],['HCB-1']]]);
+ASPx.createControl(ASPxClientPopupControl,'ContentPlaceHolder1_gridMain_DXFREditorcol8_DDD','',{'uniqueID':'ctl00$ContentPlaceHolder1$gridMain$DXFREditorcol8$DDD','adjustInnerControlsSizeOnShow':false,'popupAnimationType':'slide','closeAction':'CloseButton','popupHorizontalAlign':'LeftSides','popupVerticalAlign':'Below','isPopupPositionCorrectionOn':false},{'Shown':function (s, e) { ASPx.DDBPCShown('ContentPlaceHolder1_gridMain_DXFREditorcol8', e); }});
+
+//-->
+</script><script id="dxss_1080268027">
+<!--
+ASPx.AddHoverItems('ContentPlaceHolder1_gridMain_DXFREditorcol8',[[['dxeButtonEditButtonHover_Metropolis'],[''],['B-100','B-1']]]);
+ASPx.AddPressedItems('ContentPlaceHolder1_gridMain_DXFREditorcol8',[[['dxeButtonEditButtonPressed_Metropolis'],[''],['B-100','B-1']]]);
+ASPx.AddDisabledItems('ContentPlaceHolder1_gridMain_DXFREditorcol8',[[['dxeDisabled_Metropolis'],[''],['','I']],[['dxeDisabled_Metropolis dxeButtonDisabled_Metropolis'],[''],['B-100','B-1'],,[[{'spriteCssClass':'dxEditors_edtClearDisabled_Metropolis'}],[{'spriteCssClass':'dxEditors_edtDropDownDisabled_Metropolis'}]],['Img']]]);
+ASPx.createControl(ASPxClientDateEdit,'ContentPlaceHolder1_gridMain_DXFREditorcol8','',{'callBack':function(arg) { WebForm_DoCallback('ctl00$ContentPlaceHolder1$gridMain$DXFREditorcol8',arg,ASPx.Callback,'ContentPlaceHolder1_gridMain_DXFREditorcol8',ASPx.CallbackError,true); },'uniqueID':'ctl00$ContentPlaceHolder1$gridMain$DXFREditorcol8','scStates':2,'scPostfix':'Metropolis','stateObject':{'rawValue':'N','useMinDateInsteadOfNull':false},'autoCompleteAttribute':{'name':'autocomplete','value':'off'},'outOfRangeWarningClassName':'dxeOutOfRWarn_Metropolis dxeOutOfRWarnRight_Metropolis','outOfRangeWarningMessages':['The date must be in the range {0}...{1}', 'The date must be greater than or equal to {0}', 'The date must be less than or equal to {0}'],'forceShowClearButtonAlways':true,'dateFormatter':ASPx.DateFormatter.Create('dd/MM/yyyy')},{'ValueChanged':function(s, event) { ASPx.GVFilterChanged('ContentPlaceHolder1_gridMain',s); },'KeyDown':function(s, event) { ASPx.GVFilterSpecKeyPress('ContentPlaceHolder1_gridMain', s, event); }},null,{'decorationStyles':[{'key':'F','className':'dxeFocused_Metropolis','cssText':''}]});
+
+//-->
+</script></td><td class="dxgv" style="border-right-width:0px;"><table class="dxeTextBoxSys dxeTextBox_Metropolis dxeTextBoxDefaultWidthSys" id="ContentPlaceHolder1_gridMain_DXFREditorcol6" style="width:100%;">
+					<tr>
+						<td class="dxic" style="width:100%;"><input class="dxeEditArea_Metropolis dxeEditAreaSys" id="ContentPlaceHolder1_gridMain_DXFREditorcol6_I" name="ctl00$ContentPlaceHolder1$gridMain$DXFREditorcol6" onchange="ASPx.EValueChanged(&#39;ContentPlaceHolder1_gridMain_DXFREditorcol6&#39;)" type="text" /></td>
+					</tr>
+				</table><script id="dxss_540125279">
+<!--
+ASPx.createControl(ASPxClientTextBox,'ContentPlaceHolder1_gridMain_DXFREditorcol6','',{'uniqueID':'ctl00$ContentPlaceHolder1$gridMain$DXFREditorcol6','scStates':6,'scPostfix':'Metropolis'},{'ValueChanged':function(s, event) { ASPx.GVFilterChanged('ContentPlaceHolder1_gridMain',s); },'KeyDown':function(s, event) { ASPx.GVFilterKeyPress('ContentPlaceHolder1_gridMain',s,event); },'UserInput':function(s, event) { ASPx.GVFilterUserInput('ContentPlaceHolder1_gridMain',s); }},null,{'decorationStyles':[{'key':'F','className':'dxeFocused_Metropolis','cssText':''}]});
+
+//-->
+</script></td>
+			</tr><tr id="ContentPlaceHolder1_gridMain_DXDataRow0" class="dxgvDataRow_Metropolis">
+				<td class="dxgvCommandColumn_Metropolis dxgv dx-ac" onclick="ASPx.GVScheduleCommand(&#39;ContentPlaceHolder1_gridMain&#39;,[&#39;Select&#39;,0],1)"><span class="dxWeb_edtCheckBoxUnchecked_Metropolis dxICheckBox_Metropolis dxichSys dx-not-acc"><input id="ContentPlaceHolder1_gridMain_DXSelBtn0" class="dxKBSI" value="U" type="text" readonly="readonly" style="border-width:0;width:0;height:0;padding:0;margin:0;background-color:transparent;display:block;" /></span></td><td class="dxgv">001</td><td class="dxgv dx-ac"><img src="/images/files/Support%20OS/OS/WIN%207%20USB%203.0/Win%207%208%2010%20AnhDV%202020%2032bit.iso.jpg" alt="" style="height:32px;width:32px;" /></td><td id="ContentPlaceHolder1_gridMain_tccell0_2" class="dxgv">
+                                <a style="font-size: 15px;" href='files/Support OS/OS/WIN 7 USB 3.0/Win 7 8 10 AnhDV 2020 32bit.iso'>Win 7 8 10 AnhDV 2020 32bit</a>
+                            </td><td class="dxgv">iso</td><td class="dxgv">3,87 Gb</td><td class="dxgv">21/11/2025 12:26:08</td><td class="dxgv">13/02/2023 14:24:00</td><td id="ContentPlaceHolder1_gridMain_tccell0_6" class="dxgv" style="border-right-width:0px;">
+                                <a id="ContentPlaceHolder1_gridMain_cell0_6_lnkView_0" class="btn btn-outline-primary" href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder1$gridMain$cell0_6$TC$lnkView&#39;,&#39;&#39;)">Xem</a>
+                                <a id="ContentPlaceHolder1_gridMain_cell0_6_lnkDownload_0" class="btn btn-outline-primary" href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder1$gridMain$cell0_6$TC$lnkDownload&#39;,&#39;&#39;)">Tải về</a>
+                            </td>
+			</tr><tr id="ContentPlaceHolder1_gridMain_DXDataRow1" class="dxgvDataRow_Metropolis">
+				<td class="dxgvCommandColumn_Metropolis dxgv dx-ac" onclick="ASPx.GVScheduleCommand(&#39;ContentPlaceHolder1_gridMain&#39;,[&#39;Select&#39;,1],1)"><span class="dxWeb_edtCheckBoxUnchecked_Metropolis dxICheckBox_Metropolis dxichSys dx-not-acc"><input id="ContentPlaceHolder1_gridMain_DXSelBtn1" class="dxKBSI" value="U" type="text" readonly="readonly" style="border-width:0;width:0;height:0;padding:0;margin:0;background-color:transparent;display:block;" /></span></td><td class="dxgv">002</td><td class="dxgv dx-ac"><img src="/images/files/Support%20OS/OS/WIN%207%20USB%203.0/Win%207%208%2010%20AnhDV%202020%2064bit.iso.jpg" alt="" style="height:32px;width:32px;" /></td><td id="ContentPlaceHolder1_gridMain_tccell1_2" class="dxgv">
+                                <a style="font-size: 15px;" href='files/Support OS/OS/WIN 7 USB 3.0/Win 7 8 10 AnhDV 2020 64bit.iso'>Win 7 8 10 AnhDV 2020 64bit</a>
+                            </td><td class="dxgv">iso</td><td class="dxgv">4,88 Gb</td><td class="dxgv">21/11/2025 12:26:46</td><td class="dxgv">13/02/2023 14:57:48</td><td id="ContentPlaceHolder1_gridMain_tccell1_6" class="dxgv" style="border-right-width:0px;">
+                                <a id="ContentPlaceHolder1_gridMain_cell1_6_lnkView_1" class="btn btn-outline-primary" href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder1$gridMain$cell1_6$TC$lnkView&#39;,&#39;&#39;)">Xem</a>
+                                <a id="ContentPlaceHolder1_gridMain_cell1_6_lnkDownload_1" class="btn btn-outline-primary" href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder1$gridMain$cell1_6$TC$lnkDownload&#39;,&#39;&#39;)">Tải về</a>
+                            </td>
+			</tr><tr id="ContentPlaceHolder1_gridMain_DXDataRow2" class="dxgvDataRow_Metropolis">
+				<td class="dxgvCommandColumn_Metropolis dxgv dx-ac" onclick="ASPx.GVScheduleCommand(&#39;ContentPlaceHolder1_gridMain&#39;,[&#39;Select&#39;,2],1)"><span class="dxWeb_edtCheckBoxUnchecked_Metropolis dxICheckBox_Metropolis dxichSys dx-not-acc"><input id="ContentPlaceHolder1_gridMain_DXSelBtn2" class="dxKBSI" value="U" type="text" readonly="readonly" style="border-width:0;width:0;height:0;padding:0;margin:0;background-color:transparent;display:block;" /></span></td><td class="dxgv">003</td><td class="dxgv dx-ac"><img src="/images/files/Support%20OS/OS/WIN%207%20USB%203.0/Windows7_x32_USB3.0_8-2018%5Banh-dv.com%5D.iso.jpg" alt="" style="height:32px;width:32px;" /></td><td id="ContentPlaceHolder1_gridMain_tccell2_2" class="dxgv">
+                                <a style="font-size: 15px;" href='files/Support OS/OS/WIN 7 USB 3.0/Windows7_x32_USB3.0_8-2018[anh-dv.com].iso'>Windows7_x32_USB3.0_8-2018[anh-dv.com]</a>
+                            </td><td class="dxgv">iso</td><td class="dxgv">2,89 Gb</td><td class="dxgv">21/11/2025 12:27:32</td><td class="dxgv">15/10/2024 14:36:37</td><td id="ContentPlaceHolder1_gridMain_tccell2_6" class="dxgv" style="border-right-width:0px;">
+                                <a id="ContentPlaceHolder1_gridMain_cell2_6_lnkView_2" class="btn btn-outline-primary" href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder1$gridMain$cell2_6$TC$lnkView&#39;,&#39;&#39;)">Xem</a>
+                                <a id="ContentPlaceHolder1_gridMain_cell2_6_lnkDownload_2" class="btn btn-outline-primary" href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder1$gridMain$cell2_6$TC$lnkDownload&#39;,&#39;&#39;)">Tải về</a>
+                            </td>
+			</tr><tr id="ContentPlaceHolder1_gridMain_DXDataRow3" class="dxgvDataRow_Metropolis">
+				<td class="dxgvCommandColumn_Metropolis dxgv dx-ac" onclick="ASPx.GVScheduleCommand(&#39;ContentPlaceHolder1_gridMain&#39;,[&#39;Select&#39;,3],1)" style="border-bottom-width:0px;"><span class="dxWeb_edtCheckBoxUnchecked_Metropolis dxICheckBox_Metropolis dxichSys dx-not-acc"><input id="ContentPlaceHolder1_gridMain_DXSelBtn3" class="dxKBSI" value="U" type="text" readonly="readonly" style="border-width:0;width:0;height:0;padding:0;margin:0;background-color:transparent;display:block;" /></span></td><td class="dxgv" style="border-bottom-width:0px;">004</td><td class="dxgv dx-ac" style="border-bottom-width:0px;"><img src="/images/files/Support%20OS/OS/WIN%207%20USB%203.0/Windows7_x64_USB3.0_8-2018%5Banh-dv.com%5D.iso.jpg" alt="" style="height:32px;width:32px;" /></td><td id="ContentPlaceHolder1_gridMain_tccell3_2" class="dxgv" style="border-bottom-width:0px;">
+                                <a style="font-size: 15px;" href='files/Support OS/OS/WIN 7 USB 3.0/Windows7_x64_USB3.0_8-2018[anh-dv.com].iso'>Windows7_x64_USB3.0_8-2018[anh-dv.com]</a>
+                            </td><td class="dxgv" style="border-bottom-width:0px;">iso</td><td class="dxgv" style="border-bottom-width:0px;">4,04 Gb</td><td class="dxgv" style="border-bottom-width:0px;">21/11/2025 12:27:59</td><td class="dxgv" style="border-bottom-width:0px;">15/10/2024 14:45:34</td><td id="ContentPlaceHolder1_gridMain_tccell3_6" class="dxgv" style="border-right-width:0px;border-bottom-width:0px;">
+                                <a id="ContentPlaceHolder1_gridMain_cell3_6_lnkView_3" class="btn btn-outline-primary" href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder1$gridMain$cell3_6$TC$lnkView&#39;,&#39;&#39;)">Xem</a>
+                                <a id="ContentPlaceHolder1_gridMain_cell3_6_lnkDownload_3" class="btn btn-outline-primary" href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder1$gridMain$cell3_6$TC$lnkDownload&#39;,&#39;&#39;)">Tải về</a>
+                            </td>
+			</tr>
+		</table><table id="ContentPlaceHolder1_gridMain_LP" class="dxgvLoadingPanel_Metropolis" style="left:0px;top:0px;z-index:30000;display:none;">
+			<tr>
+				<td class="dx" style="padding-right:0px;"><img class="dxlp-loadingImage dxlp-imgPosLeft" src="/DXR.axd?r=1_87-71gQv" alt="" style="vertical-align:middle;" /></td><td class="dx" style="padding-left:0px;"><span id="ContentPlaceHolder1_gridMain_TL">Loading&hellip;</span></td>
+			</tr>
+		</table><div id="ContentPlaceHolder1_gridMain_LD" class="dxgvLoadingDiv_Metropolis" style="display:none;z-index:29999;position:absolute;">
+
+		</div><img id="ContentPlaceHolder1_gridMain_IADD" class="dxGridView_gvDragAndDropArrowDown_Metropolis" src="/DXR.axd?r=1_87-71gQv" alt="Down Arrow" style="position:absolute;visibility:hidden;top:-100px;" /><img id="ContentPlaceHolder1_gridMain_IADU" class="dxGridView_gvDragAndDropArrowUp_Metropolis" src="/DXR.axd?r=1_87-71gQv" alt="Up Arrow" style="position:absolute;visibility:hidden;top:-100px;" /><img id="ContentPlaceHolder1_gridMain_IADL" class="dxGridView_gvDragAndDropArrowLeft_Metropolis" src="/DXR.axd?r=1_87-71gQv" alt="Left Arrow" style="position:absolute;visibility:hidden;top:-100px;" /><img id="ContentPlaceHolder1_gridMain_IADR" class="dxGridView_gvDragAndDropArrowRight_Metropolis" src="/DXR.axd?r=1_87-71gQv" alt="Right Arrow" style="position:absolute;visibility:hidden;top:-100px;" /><img id="ContentPlaceHolder1_gridMain_IDHF" class="dxGridView_gvDragAndDropHideColumn_Metropolis" src="/DXR.axd?r=1_87-71gQv" alt="Hide" style="position:absolute;visibility:hidden;top:-100px;" /></td>
+	</tr>
+</table><script id="dxss_1946063431">
+<!--
+ASPx.createControl(ASPxClientGridView,'ContentPlaceHolder1_gridMain','',{'callBack':function(arg) { WebForm_DoCallback('ctl00$ContentPlaceHolder1$gridMain',arg,ASPx.Callback,'ContentPlaceHolder1_gridMain',ASPx.CallbackError,true); },'uniqueID':'ctl00$ContentPlaceHolder1$gridMain','stateObject':{'keys':['files/Support OS/OS/WIN 7 USB 3.0/Win 7 8 10 AnhDV 2020 32bit.iso','files/Support OS/OS/WIN 7 USB 3.0/Win 7 8 10 AnhDV 2020 64bit.iso','files/Support OS/OS/WIN 7 USB 3.0/Windows7_x32_USB3.0_8-2018[anh-dv.com].iso','files/Support OS/OS/WIN 7 USB 3.0/Windows7_x64_USB3.0_8-2018[anh-dv.com].iso'],'callbackState':'l7bBUBq/ttohpQ+zVEKJCn3yqkQdNezUQE42wXi2y7W5lc/7LPs5Wdxbm4gGiCPE6nPr2qBNyqEx1Ktg/JsDYdqh/28b7lFWJYzu3wuJ+JiWjJfrSEJ+YVsKuM5ay5b9zHK8uysJKHoNKp4v8uCsmwIysf52yzsgW40QoPMs3GPZNJ9TPUAshiqyVVJ+b1f+NvVYFN4hCI8xq08YbfIWry5PJpVrUZxyc+gTAe4bpUa+QBUhnnGj8w6tnwZChgND0Slm1ADWirbZxBaz8gDJh2WC1ETgUj5X51rC50fYsR47oZYBQ9oXAWX3D4A93Pv/79HRP9ZxFdO97Ozb6fdZu7326MnXLdgxvMAGOGml3Gk4wNThmGYHdxxgm12oYvwyVBe1+iR/wNCDtR+oT+Nbc8uUjHWxr4KgFy/VjFuyxFDYufFr7TAlsAxAOCDhyTTLJUEYXP6l0XaiLMmz93x2gi05hmkqnf4BQ+QJ+rxq9iG/SktJMqrj7jClDHr+2/KH7BIynlJd59yLo51qCTyBDjfVw24QO5lE3a4MWnduWbEtV/OBAmZA6qF6R+nqX6HMqIDLlsREAsxDCpSmaaCXqGqP0kxWdKQ4x7/iuoMv3GOjTtgUtkDY2iKE0iWCU/wq95ygJ90x68nXVCqHRmSFyGWBVdr1Dd9zT9pn+tRL3bYVTcsP0OtifIb6h8wLQyoM8HP4lIr5ZdDflJlLokahhCVHBdGVRqIcWR1VsuPVJ3CpF1EgMNC2/AuTC6ajkAfsf/VmFCQ817TzK33fRi2O+8Xd82Hm5gJSaOKAHA2iMST+SH//+qOz6zKcUEv3tujxxSUkSGdSz3V6poDYS2plQICmxvyT7H6magZyqJz9gBDCQuCWhVqZA4UxL5cm0ecveLcDoyQyr+3gjnoC6fUhf5Bqb7MOvD6GpnwDRGpfD+jolL5Iu5zdoS2+CsyZJRYKtG4NloYbLvkEfUDsXWC+wnmh6JwG2I/3bRA/CLAQbKApUeZqj7NK+LVcKyWKL5NC3/mWl2m4YBllWLmjfis+m/F/4lzMSHDOWPHxMzM1B5YBmEHJnW1b46w6e23VfsIHJN+o1z9D+OH3hI+kswh6Gxy4XcFg5h5vw0d+7NnUAyrTtbQ7bACzkOLBtt6BJQGU3JJ7ZeBPn2+1sNXfPTfJJVy2Scncion89lzP2+ycjQtFuAlCuVtJlAOtZ4TTKlDgxfT2krswOq8icGueG6+k9yXGWSbz4yp8/OmctOugBMvrmgTB6CeCnFeC9n1A2TWV8Jmvm0tQk7Id+m7Uaq0c88lIHEeVg+4uJTwV3LV0Hx5Xem+aNY14HeIsJsRs9dQ5XK4CCE0AgrxE9pUSv1zKo8wkKVFrCzQcRPHZ/LKCQD1mfBtmt1hVA6+tH2GS91RSfWT/xixrb7vg8Xu9iLJ+FE6EDvN982AcqhjghgFNopqTDx65IV5KMN1JDh5TPJItSCAhVMSoJiUOCUqrC2oiZo1VDiLc9BJtwX5v3GswjVv/I1j5tjbXN2/W7zzj1lMT0rkHBPwj9SIDTK/HTOJzrRFUdyVh4oY8Cyto9c7sEGL0YSUMz3YBohPiclf7W4DRDYHJ6QTRNgDgENQk41nJAEHH4UB2CTqj5+gAr8wTSJWO91O2WC+Kt50iwLTQOmqRnqEYOMdd87PwfanrAkyEbHHoyNOYjo9nRS2gJ8jgXxNkkIa6iuye5cENGWYM/uhjRwY4y0ZI79xAJt+UHVzTGR8wCptZ5IxmNqXopgOnyPPDG0ZU/R3wIMBqUKujBwWvbupu7UPNoZHaO8O1wT78Ju4Uogm6v6rPpRZJ6zvQFiABwQDBbb0VLgsak0avxQVLAtnDA+fBONykbXkRo3DnVDEtjgy8RwzWmt15T7B6EPgzr6WvBWIDKi32+M3OSv5v9bPH64buUzaPP4PyXQ15jl+yNbsjQ+62iY8KndrOvJXy5keCZ6XmVHeiLc2lFEv9bniNGhDowzaO9F/gsAeKFpIPSMLuHEQkxxguGH8uE+PkAviK/2unLdqysDXJx/mzrPExaOWo8aJ7xulT9sDJOAPevt2k+t32X/TVswAKV21Ga1RQkA8uds4PF9gwvBkA7w04GlqKUGsruzGZ7ZWbu+pY34s5/bUBm8J+DV9WRho=','groupLevelState':{},'selection':''},'callBacksEnabled':true,'pageRowCount':4,'pageRowSize':10,'pageIndex':-1,'pageCount':1,'selectedWithoutPageRowCount':0,'checkBoxImageProperties':{'4':['dxWeb_edtCheckBoxChecked_Metropolis','dxWeb_edtCheckBoxUnchecked_Metropolis','dxWeb_edtCheckBoxGrayed_Metropolis'],'8':['dxWeb_edtCheckBoxCheckedDisabled_Metropolis','dxWeb_edtCheckBoxUncheckedDisabled_Metropolis','dxWeb_edtCheckBoxGrayedDisabled_Metropolis']},'icbFocusedStyle':['dxICBFocused_Metropolis',''],'visibleStartIndex':0,'focusedRowIndex':-1,'allowFocusedRow':false,'allowSelectByItemClick':false,'allowSelectSingleRowOnly':false,'callbackOnFocusedRowChanged':false,'callbackOnSelectionChanged':false,'editState':0,'editItemVisibleIndex':-1,'searchPanelFilter':'','selectAllBtnStateWithoutPage':null,'selectAllSettings':[{'index':0,'mode':1}],'allowDelete':false,'allowEdit':false,'allowInsert':false,'toolbarsProp':[[0,'access']],'columnProp':[[0,,,,0,,,,0,,1,,,0],[1,,,'Index',,,,,1],[2,,,'FileName',,,,,3],[3,,,'Icon',0,,,,2,,,,,0],[4,,,'Extension',,,,,4],[5,,,'FileSize',,,,,5],[6,,'Download','DuongDan',,,,,8],[7,,,'DateCreated',,3,,,6],[8,,,'DateUpdated',,3,,,7]],'shouldScrollToNewRow':false,'editMode':2,'indentColumnCount':0,'allowChangeColumnHierarchy':false,'allowMultiColumnAutoFilter':false,'autoFilterDelay':1200},{'ToolbarItemClick':function(s, e) {
+                    e.processOnServer=true;
+                    e.usePostBack=true;
+                }});
+ASPxClientGridBase.PostponeInitialize('ContentPlaceHolder1_gridMain',({'commandButtonIDs':[],'styleInfo':{'ei':'<tr class="dxgvEditingErrorRow_Metropolis">\r\n\t<td class="dxgv" data-colSpan="9" style="border-right-width:0px;"></td>\r\n</tr>','fc':{'className':'dxgvFocusedCell_Metropolis'},'sc':{'className':'dxgvSelectedCell_Metropolis'},'bec':{'className':'dxgvBatchEditCell_Metropolis dxgv'},'bemc':{'className':'dxgvBatchEditModifiedCell_Metropolis dxgv'},'bemergmc':{'className':'dxgvBatchEditModifiedCell_Metropolis dxgvBatchEditCell_Metropolis dxgv'},'bedi':{'className':'dxgvBatchEditDeletedItem_Metropolis dxgv'},'sel':{'className':'dxgvSelectedRow_Metropolis'},'fi':{'className':'dxgvFocusedRow_Metropolis'},'fgi':{'className':'dxgvFocusedGroupRow_Metropolis'},'beni':{'className':'dxgvBatchEditNewItem_Metropolis dxgv'}}}));
+
+//-->
+</script>
+            </div>
+        </div>
+    </div>
+
+        </div>
+
+
+
+        <br />
+        <br />
+
+    
+
+<script type="text/javascript">
+//<![CDATA[
+
+WebForm_InitCallback();//]]>
+</script>
+</form>
+</body>
+</html>
